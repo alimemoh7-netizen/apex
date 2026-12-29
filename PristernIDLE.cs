@@ -274,6 +274,7 @@ class Shell : Form, IThemed
             info.RedirectStandardInput = true;
             info.RedirectStandardOutput = true;
             info.EnvironmentVariables["PRISTERN_GUI"] = "1";
+            info.EnvironmentVariables["PRISTERN_LIBS"] = Path.Combine(Path.GetDirectoryName(Application.ExecutablePath), "libs");
             info.StandardOutputEncoding = Encoding.UTF8;
             Process started = Process.Start(info);
             process = started;
